@@ -1,0 +1,9 @@
+{
+  "appId": "com.mastiplay.arcade",
+  "appName": "Masti Play",
+  "webDir": "www",
+  "backgroundColor": "#fff9eb",
+  "android": {
+    "allowMixedContent": false
+  }
+}
